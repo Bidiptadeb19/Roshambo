@@ -1,0 +1,80 @@
+nav{
+	background-color: rgb(0, 9, 75);
+}
+h3{
+	color:white;
+	font-family:serif;
+	text-align:center;
+	padding:15px;
+	font-weight:bold;
+}
+.images{
+	padding-top:20px;
+	display:flex;
+	justify-content:center;
+	gap:15px;
+}
+.image{
+	display:flex;
+	justify-content:center;
+	align-items:center;
+	border-radius:50%;
+	width:100px;
+	height:100px;
+}
+.image:hover{
+	cursor:pointer;
+	background-color:black;
+}
+img{
+	display:flex;
+	justify-content:center;
+	text-align:center;
+	height:85px;
+	width:90px;
+	border-radius:50%;
+	object-fit:cover;
+	gap:15px;
+}
+
+.score{
+	display:flex;
+	justify-content:center;
+	text-align:center;
+	gap:50px;
+}
+.userplay,
+.compplay{
+	text-align:center;
+	font-family:serif;
+}
+.score1,
+.score2{
+	font-size:40px;
+	margin-bottom:0;
+}
+.user,
+.comp{
+	font-size:20px;
+	margin-bottom:0;
+}
+.now{
+	margin-top:20px;
+	display:flex;
+	justify-content:center;
+	text-align:center;
+}
+
+#button{
+	margin-top:20px;
+	font-family:serif;
+	display:flex;
+	justify-content:center;
+	text-align:center;
+	font-size:17px;
+	background-color:black;
+	display:inline;
+	padding:5px;
+	color:white;
+	border-radius:4px;
+}
